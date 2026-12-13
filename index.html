@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Archive Estetika – Portofolio Azam Estetika Ramadhan</title>
+<meta name="claude:search" content="Portofolio Archive Estetika milik Azam Estetika Ramadhan, seorang desainer grafis, editor foto, dan fotografer. Tampilan bertema badan kamera dengan lensa, tombol rana, dan aksen merah. Ada profil, keahlian, galeri proyek yang bisa difilter, serta kontak WhatsApp, Instagram, dan Gmail.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="flash"></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#beranda">ARCHIVE <span>ESTETIKA</span></a>
+    <button id="tombolMenu" aria-label="Buka menu">☰</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- BERANDA -->
+  <section id="beranda">
+    <div class="wrap">
+      <div>
+        <div class="sapaan">Halo, aku Azam 👋</div>
+        <h1>Archive<br>Estetika</h1>
+        <p>Tempat aku menyimpan hasil jepretan, editan, dan desain. Semua berawal dari hobi melihat hal biasa jadi terlihat bagus.</p>
+        <a class="tombol merah" href="#proyek">Lihat karya</a>
+        <a class="tombol" href="#kontak">Ajak kerja bareng</a>
+      </div>
+      <div>
+        <div class="lensa-box">
+          <button class="lensa" id="lensa" aria-label="Klik untuk memotret"></button>
+          <div class="titik-merah"></div>
+        </div>
+        <p class="petunjuk">Coba klik lensanya 📸</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG SAYA -->
+  <section id="tentang">
+    <div class="wrap tentang">
+      <div class="foto">
+        <!-- Ganti src dengan foto kamu, contoh: src="azam.jpg" -->
+        <img alt="Foto Azam Estetika Ramadhan" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'><rect width='300' height='300' fill='%23c8c8cc'/><circle cx='150' cy='115' r='55' fill='%2355555c'/><path d='M40 300c0-80 50-130 110-130s110 50 110 130z' fill='%2355555c'/></svg>">
+        <p>Azam, 2026</p>
+      </div>
+      <div>
+        <h2>Tentang Saya</h2>
+        <p>Namaku <strong>Azam Estetika Ramadhan</strong>. Aku suka bikin sesuatu terlihat enak dipandang, entah lewat kamera, aplikasi edit, atau software desain.</p>
+        <p>Aku biasa memotret orang, produk, dan suasana sekitar. Habis itu fotonya aku rapikan warnanya sampai terasa hidup tapi tetap natural. Kalau butuh poster atau konten media sosial, aku juga bisa bantu desainnya.</p>
+        <p>Di <strong>Archive Estetika</strong> aku mengumpulkan semua karya itu supaya gampang dilihat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAHLIAN -->
+  <section id="keahlian">
+    <div class="wrap">
+      <h2>Keahlian</h2>
+      <div class="keahlian">
+        <div class="kartu">
+          <div class="ikon">🎨</div>
+          <h3>Desain Grafis</h3>
+          <p>Poster, logo, dan konten media sosial.</p>
+          <div class="meter"><i class="isi"></i><i class="isi"></i><i class="isi"></i><i class="isi"></i><i></i></div>
+        </div>
+        <div class="kartu">
+          <div class="ikon">🖼️</div>
+          <h3>Edit Foto</h3>
+          <p>Retouch, koreksi warna, dan color grading.</p>
+          <div class="meter"><i class="isi"></i><i class="isi"></i><i class="isi"></i><i class="isi"></i><i class="isi"></i></div>
+        </div>
+        <div class="kartu">
+          <div class="ikon">📷</div>
+          <h3>Fotografi</h3>
+          <p>Potret, produk, acara, dan pemandangan.</p>
+          <div class="meter"><i class="isi"></i><i class="isi"></i><i class="isi"></i><i class="isi"></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYEK -->
+  <section id="proyek" style="padding-top:0">
+    <div class="wrap">
+      <h2>Proyek</h2>
+      <div class="filter">
+        <button class="aktif" data-kategori="semua">Semua</button>
+        <button data-kategori="foto">Fotografi</button>
+        <button data-kategori="edit">Edit Foto</button>
+        <button data-kategori="desain">Desain</button>
+      </div>
+      <!-- Mau pakai foto sendiri? Tambahkan style="background-image:url(foto.jpg);background-size:cover" di div.gambar -->
+      <div class="galeri">
+        <div class="proyek" data-kategori="foto"><div class="gambar g1"></div><div class="teks"><small>Fotografi</small><h3>Potret Senja</h3></div></div>
+        <div class="proyek" data-kategori="edit"><div class="gambar g2"></div><div class="teks"><small>Edit Foto</small><h3>Color Grading Perjalanan</h3></div></div>
+        <div class="proyek" data-kategori="desain"><div class="gambar g3"></div><div class="teks"><small>Desain</small><h3>Logo Kedai Kopi</h3></div></div>
+        <div class="proyek" data-kategori="foto"><div class="gambar g4"></div><div class="teks"><small>Fotografi</small><h3>Foto Produk Tanaman</h3></div></div>
+        <div class="proyek" data-kategori="desain"><div class="gambar g5"></div><div class="teks"><small>Desain</small><h3>Poster Festival Musik</h3></div></div>
+        <div class="proyek" data-kategori="edit"><div class="gambar g6"></div><div class="teks"><small>Edit Foto</small><h3>Retouch Sebelum dan Sesudah</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <div class="wrap">
+      <h2>Kontak</h2>
+      <p>Mau pesan jasa foto, edit, atau desain? Chat aja, santai kok.</p>
+      <div class="kontak">
+        <!-- Ganti nomor, username, dan email dengan punyamu -->
+        <a href="https://wa.me/6281234567890?text=Halo%20Azam%2C%20aku%20mau%20tanya%20jasa%20kamu" target="_blank" rel="noopener">
+          <small>WhatsApp</small><b>+62 812-3456-7890</b>
+        </a>
+        <a href="https://instagram.com/usernamekamu" target="_blank" rel="noopener">
+          <small>Instagram</small><b>@usernamekamu</b>
+        </a>
+        <a href="mailto:emailkamu@gmail.com">
+          <small>Gmail</small><b>emailkamu@gmail.com</b>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="tahun">2026</span> Archive Estetika – Azam Estetika Ramadhan</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
